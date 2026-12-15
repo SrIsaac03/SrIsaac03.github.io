@@ -16,7 +16,7 @@ Exposición: verde = 100% invertido · ámbar = 50% · rojo = 0% (liquidez).
 | **Entrenamiento 1991–2010** | Semáforo | 8.3% | 11.5% | 0.75 | -18% |
 | | Comprar y mantener | 6.9% | 18.7% | 0.45 | -57% |
 | **Validación 2011–2026 (fuera de muestra)** | Semáforo | 7.5% | 11.7% | 0.68 | -19% |
-| | Comprar y mantener | 11.4% | 17.2% | 0.72 | -34% |
+| | Comprar y mantener | 11.4% | 17.2% | 0.71 | -34% |
 | **Período completo 1991–2026** | Semáforo | 8.0% | 11.6% | 0.72 | -19% |
 | | Comprar y mantener | 8.9% | 18.0% | 0.56 | -57% |
 
@@ -31,14 +31,14 @@ La base es el % incondicional (el mercado sube la mayoría de los períodos: sup
 | Entrenamiento 1991–2010 | 🟡 ámbar | 899 | 77.6% | 4.6% | 76.7% |
 | Entrenamiento 1991–2010 | 🔴 rojo | 1118 | 46.8% | -1.8% | 41.4% |
 | Entrenamiento 1991–2010 | *base (todos)* | 4979 | 66.2% | 1.9% | 70.9% |
-| Validación 2011–2026 (fuera de muestra) | 🟢 verde | 2789 | 75.1% | 2.6% | 77.5% |
+| Validación 2011–2026 (fuera de muestra) | 🟢 verde | 2790 | 75.1% | 2.6% | 77.5% |
 | Validación 2011–2026 (fuera de muestra) | 🟡 ámbar | 631 | 73.7% | 2.7% | 84.6% |
 | Validación 2011–2026 (fuera de muestra) | 🔴 rojo | 527 | 75.5% | 5.6% | 83.5% |
-| Validación 2011–2026 (fuera de muestra) | *base (todos)* | 3947 | 74.9% | 3.0% | 79.5% |
-| Período completo 1991–2026 | 🟢 verde | 5786 | 72.7% | 2.6% | 78.9% |
+| Validación 2011–2026 (fuera de muestra) | *base (todos)* | 3948 | 74.9% | 3.0% | 79.5% |
+| Período completo 1991–2026 | 🟢 verde | 5787 | 72.6% | 2.6% | 78.8% |
 | Período completo 1991–2026 | 🟡 ámbar | 1558 | 76.4% | 3.9% | 80.6% |
 | Período completo 1991–2026 | 🔴 rojo | 1645 | 56.0% | 0.5% | 56.4% |
-| Período completo 1991–2026 | *base (todos)* | 8989 | 70.3% | 2.4% | 75.0% |
+| Período completo 1991–2026 | *base (todos)* | 8990 | 70.3% | 2.4% | 75.0% |
 
 **Lectura:** el valor del semáforo no está en "predecir" el mercado sino en (a) que los días verdes
 suben con más frecuencia y más cuantía que la base, y (b) que estar fuera en los rojos recorta las
@@ -51,8 +51,8 @@ Aportación mensual constante. "Con timing": verde invierte todo lo acumulado, �
 | Período | Valor final DCA fija | Valor final DCA con timing | Ratio |
 |---|---|---|---|
 | Entrenamiento 1991–2010 | 382.8× | 389.9× | 1.019 |
-| Validación 2011–2026 (fuera de muestra) | 528.1× | 522.1× | 0.989 |
-| Período completo 1991–2026 | 2668.2× | 2702.5× | 1.013 |
+| Validación 2011–2026 (fuera de muestra) | 522.0× | 516.1× | 0.989 |
+| Período completo 1991–2026 | 2637.4× | 2671.3× | 1.013 |
 
 ## 4. Selección de activos (momentum/volatilidad, top-5 mensual vs. equiponderado)
 
