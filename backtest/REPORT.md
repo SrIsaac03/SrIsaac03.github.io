@@ -31,14 +31,14 @@ La base es el % incondicional (el mercado sube la mayoría de los períodos: sup
 | Entrenamiento 1991–2010 | 🟡 ámbar | 899 | 77.6% | 4.6% | 76.7% |
 | Entrenamiento 1991–2010 | 🔴 rojo | 1118 | 46.8% | -1.8% | 41.4% |
 | Entrenamiento 1991–2010 | *base (todos)* | 4979 | 66.2% | 1.9% | 70.9% |
-| Validación 2011–2026 (fuera de muestra) | 🟢 verde | 2794 | 74.9% | 2.6% | 77.4% |
+| Validación 2011–2026 (fuera de muestra) | 🟢 verde | 2796 | 74.9% | 2.6% | 77.3% |
 | Validación 2011–2026 (fuera de muestra) | 🟡 ámbar | 631 | 73.7% | 2.7% | 84.6% |
 | Validación 2011–2026 (fuera de muestra) | 🔴 rojo | 527 | 75.5% | 5.6% | 83.5% |
-| Validación 2011–2026 (fuera de muestra) | *base (todos)* | 3952 | 74.8% | 3.0% | 79.4% |
-| Período completo 1991–2026 | 🟢 verde | 5791 | 72.6% | 2.6% | 78.8% |
+| Validación 2011–2026 (fuera de muestra) | *base (todos)* | 3954 | 74.8% | 3.0% | 79.3% |
+| Período completo 1991–2026 | 🟢 verde | 5793 | 72.6% | 2.6% | 78.8% |
 | Período completo 1991–2026 | 🟡 ámbar | 1558 | 76.4% | 3.9% | 80.6% |
 | Período completo 1991–2026 | 🔴 rojo | 1645 | 56.0% | 0.5% | 56.4% |
-| Período completo 1991–2026 | *base (todos)* | 8994 | 70.2% | 2.4% | 75.0% |
+| Período completo 1991–2026 | *base (todos)* | 8996 | 70.2% | 2.4% | 75.0% |
 
 **Lectura:** el valor del semáforo no está en "predecir" el mercado sino en (a) que los días verdes
 suben con más frecuencia y más cuantía que la base, y (b) que estar fuera en los rojos recorta las
@@ -51,8 +51,8 @@ Aportación mensual constante. "Con timing": verde invierte todo lo acumulado, �
 | Período | Valor final DCA fija | Valor final DCA con timing | Ratio |
 |---|---|---|---|
 | Entrenamiento 1991–2010 | 382.8× | 389.9× | 1.019 |
-| Validación 2011–2026 (fuera de muestra) | 546.7× | 540.5× | 0.989 |
-| Período completo 1991–2026 | 2757.0× | 2792.4× | 1.013 |
+| Validación 2011–2026 (fuera de muestra) | 548.0× | 541.8× | 0.989 |
+| Período completo 1991–2026 | 2763.3× | 2798.8× | 1.013 |
 
 ## 4. Selección de activos (momentum/volatilidad, top-5 mensual vs. equiponderado)
 
